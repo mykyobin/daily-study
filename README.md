@@ -26,15 +26,23 @@ sql/            SQL 문제 풀이
 cs/             CS 정리 (os / architecture / database / network)
 project-log/    프로젝트 개발 일지
 templates/      정리 양식 (네 양식 모두 같은 머리말 사용)
+scripts/        노션 기록 스크립트
 ```
 
 ## 커밋 메시지
 
 - `[BOJ] 1000 A+B (Bronze V)`
 - `[SWEA] 1204 최빈수 구하기 (D2)`
+- `[PGS] 42576 완주하지 못한 선수 (Lv.1)`
 - `[BOJ] retry 2839 설탕 배달 (Silver IV)`
 - `[SQL] 모든 레코드 조회하기`
 - `[CS] OS - 프로세스와 스레드`
 - `[LOG] 프로젝트명 - 오늘 한 일`
+
+## 노션 자동 기록
+
+main에 push하면 GitHub Actions가 커밋마다 노션 공부 기록 DB에 한 줄씩 남깁니다.
+머리말로 태그를 정합니다: `[BOJ]` `[SWEA]` `[PGS]` → 알고리즘, `[SQL]` → SQL, `[CS]` → CS, `[LOG]` → 프로젝트.
+머리말이 없는 커밋은 기록하지 않습니다.
 
 문제 본문은 올리지 않고 링크만 남깁니다. 코드와 풀이, CS 정리는 직접 작성했습니다.
