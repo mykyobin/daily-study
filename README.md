@@ -25,6 +25,7 @@ algorithm/      알고리즘 풀이 (baekjoon / swea / programmers)
 sql/            SQL 문제 풀이
 cs/             CS 정리 (os / architecture / database / network)
 project-log/    프로젝트 개발 일지
+framework/      프레임워크 실습 코드 (django / javascript / vue)
 templates/      정리 양식 (네 양식 모두 같은 머리말 사용)
 ```
 
@@ -36,6 +37,7 @@ templates/      정리 양식 (네 양식 모두 같은 머리말 사용)
 - `[SQL] 모든 레코드 조회하기`
 - `[CS] OS - 프로세스와 스레드`
 - `[LOG] 프로젝트명 - 오늘 한 일`
+- `[FW] Django - 댓글 1:N 추가`
 
 문제 본문은 올리지 않고 링크만 남깁니다. 코드와 풀이, CS 정리는 직접 작성했습니다.
 
